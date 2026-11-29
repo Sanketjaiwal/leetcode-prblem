@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0540-single-element-in-a-sorted-array) |
 | [0566-reshape-the-matrix](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0566-reshape-the-matrix) |
+| [0605-can-place-flowers](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0645-set-mismatch) |
 | [0724-find-pivot-index](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0724-find-pivot-index) |
@@ -431,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0605-can-place-flowers](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0881-boats-to-save-people) |
 | [1328-break-a-palindrome](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/1328-break-a-palindrome) |
