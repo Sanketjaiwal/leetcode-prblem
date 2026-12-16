@@ -532,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0596-classes-with-at-least-5-students](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0596-classes-with-at-least-5-students) |
 | [0620-not-boring-movies](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0627-swap-sex-of-employees) |
+| [1527-patients-with-a-condition](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/1527-patients-with-a-condition) |
 | [1729-find-followers-count](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/1729-find-followers-count) |
 ## Queue
 |  |
