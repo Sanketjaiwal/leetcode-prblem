@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0412-fizz-buzz](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0434-number-of-segments-in-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0415-add-strings) |
 | [0566-reshape-the-matrix](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0867-transpose-matrix) |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0371-sum-of-two-integers) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0412-fizz-buzz](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0415-add-strings) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/Sanketjaiwal/leetcode-prblem/tree/master/0509-fibonacci-number) |
